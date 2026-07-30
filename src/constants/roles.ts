@@ -13,4 +13,4 @@ export const ROLES: RoleOption[] = [
   { value: "custom", label: "Другое (ввести вручную)", type: "non-technical" },
 ];
 
-export const DEFAULT_TOTAL_QUESTIONS = 8;
+export const DEFAULT_TOTAL_QUESTIONS = 5;

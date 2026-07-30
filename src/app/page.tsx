@@ -44,7 +44,7 @@ export default function Home() {
     status: "idle",
     messages: [],
     currentQuestionIndex: 0,
-    totalQuestions: 8,
+    totalQuestions: 5,
     startedAt: new Date(),
   });
 
@@ -288,7 +288,7 @@ export default function Home() {
       status: "idle",
       messages: [],
       currentQuestionIndex: 0,
-      totalQuestions: 8,
+      totalQuestions: 5,
       startedAt: new Date(),
     });
     setErrorMessage(null);
